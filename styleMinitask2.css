@@ -1,0 +1,9 @@
+.container{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: cyan;
+    padding: 10px;
+    border: 2px solid blue;
+    background-color: yellowgreen;
+    display: flex;
+    flex-direction: row;
+}
