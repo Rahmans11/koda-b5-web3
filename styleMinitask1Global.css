@@ -1,0 +1,21 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header,
+main{
+    padding: 10px;
+    color:goldenrod;
+    font-size: 25px;
+}
+footer{
+    padding: 10px;
+    color:goldenrod;
+    font-size: 25px;
+    text-align: center;
+}
+.container{
+    padding: 10px;
+}
